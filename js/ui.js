@@ -32,7 +32,7 @@ window.UI = (function () {
     const vw = ((window.visualViewport && window.visualViewport.width) || window.innerWidth) - padX;
     const vh = ((window.visualViewport && window.visualViewport.height) || window.innerHeight) - padY;
     const scale = Math.min(vw / 1280, vh / 720);
-    st.style.transform = `scale(${Math.max(0.2, scale).toFixed(4)})`;
+    st.style.transform = `translate(-50%, -50%) scale(${Math.max(0.2, scale).toFixed(4)})`;
 
     // iPhone 直屏時顯示溫馨橫屏提示（可隨時點「照直屏繼續玩」關閉）
     const rot = $('rotate-overlay');

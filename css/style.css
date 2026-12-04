@@ -26,18 +26,19 @@ button, .office-seat, .city-pin, .sched-slot, .pal-item, .mini-card, .vn-choice-
   position: fixed; inset: 0;
   width: 100%; height: 100%; height: 100dvh;
   padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
-  display: flex; align-items: center; justify-content: center;
   background: radial-gradient(circle at center, #111930 0%, #050811 100%);
   overflow: hidden;
 }
 
 #stage {
-  position: relative;
+  position: absolute;
+  left: 50%; top: 50%;
   width: 1280px; height: 720px;
   background: #0a1020;
   overflow: hidden;
   box-shadow: 0 24px 80px rgba(0, 0, 0, 0.92), 0 0 0 1px rgba(226, 189, 107, 0.45);
   transform-origin: center center;
+  will-change: transform;
 }
 
 /* 背景層 */
@@ -342,9 +343,9 @@ button, .office-seat, .city-pin, .sched-slot, .pal-item, .mini-card, .vn-choice-
 }
 .win-title { font-size: 18px; font-weight: 900; color: #f6d88b; letter-spacing: 0.8px; display: flex; align-items: center; gap: 8px; }
 .win-close {
-  width: 30px; height: 30px; border-radius: 50%;
-  background: rgba(190, 42, 62, 0.85); border: 1px solid #ffc2cb;
-  color: #fff; font-size: 14px; font-weight: 900; cursor: pointer;
+  width: 42px; height: 42px; border-radius: 50%;
+  background: rgba(190, 42, 62, 0.9); border: 1.5px solid #ffc2cb;
+  color: #fff; font-size: 18px; font-weight: 900; cursor: pointer;
 }
 .win-body { padding: 16px 20px; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; flex: 1; }
 

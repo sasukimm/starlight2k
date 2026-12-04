@@ -1,5 +1,5 @@
 /* 星光千禧 PWA Service Worker — 離線快取與秒開加速 */
-const CACHE_NAME = 'starlight2000-v2';
+const CACHE_NAME = 'starlight2000-v3';
 const CORE_ASSETS = [
   './',
   './index.html',
