@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="星光千禧" />
+  <meta name="theme-color" content="#0a1020" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>星光千禧 · 港星經理人</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="viewport">
+    <div id="stage">
+      <div id="bg-layer"></div>
+      <div id="bg-vignette"></div>
+
+      <!-- 頂部資訊列 -->
+      <div id="hud-top" style="display:none;"></div>
+
+      <!-- 標題畫面 -->
+      <div id="title-screen" style="display:none;"></div>
+
+      <!-- 辦公室榮譽展示架、場景Q版人物、城市地標、右側藝人小卡 -->
+      <div id="office-trophies"></div>
+      <div id="scene-actors"></div>
+      <div id="city-pins"></div>
+      <div id="roster-strip"></div>
+
+      <!-- 右側公司指令列與底部常駐快訊列 -->
+      <div id="cmd-dock" style="display:none;"></div>
+      <div id="bottom-ticker" style="display:none;"></div>
+
+      <!-- 週一至週六行程演出層 -->
+      <div id="week-runner"></div>
+
+      <!-- 彈出式經營視窗 -->
+      <div id="modal-overlay"></div>
+
+      <!-- 視覺小說劇情對話層 -->
+      <div id="vn-layer"></div>
+
+      <!-- 頂部浮動通知 -->
+      <div id="toast-box"></div>
+    </div>
+  </div>
+
+  <!-- iPhone 橫屏體驗提示（可一鍵關閉） -->
+  <div id="rotate-overlay" style="display:none;">
+    <div class="rotate-card">
+      <div style="font-size:42px;margin-bottom:8px;">📱↻</div>
+      <div style="font-size:19px;font-weight:900;color:#f6d88b;margin-bottom:8px;">建議橫向旋轉 iPhone 遊玩</div>
+      <div style="font-size:13.5px;color:#dce7fa;line-height:1.6;margin-bottom:16px;">
+        《星光千禧》採用 16:9 寬屏辦公室與日程矩陣介面，橫屏遊玩畫面更大、按鈕更易點擊！<br/>
+        <span style="color:#9ab0d6;font-size:12px;">💡 提示：喺 Safari 按「分享 ⬆ → 加入主畫面」即可全螢幕遊玩！</span>
+      </div>
+      <button class="gbtn gold sm" id="btn-dismiss-rotate">照直屏繼續玩</button>
+    </div>
+  </div>
+
+  <!-- 音效、美術、遊戲資料庫 -->
+  <script src="js/audio.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/data/data.js"></script>
+
+  <!-- 12 位千禧香港藝人獨立五章故事線 -->
+  <script src="js/data/stories/joey.js"></script>
+  <script src="js/data/stories/charlene.js"></script>
+  <script src="js/data/stories/denise.js"></script>
+  <script src="js/data/stories/miriam.js"></script>
+  <script src="js/data/stories/eason.js"></script>
+  <script src="js/data/stories/leo.js"></script>
+  <script src="js/data/stories/gigi.js"></script>
+  <script src="js/data/stories/cecilia.js"></script>
+  <script src="js/data/stories/nicholas.js"></script>
+  <script src="js/data/stories/sammi.js"></script>
+  <script src="js/data/stories/kelly.js"></script>
+  <script src="js/data/stories/louis.js"></script>
+
+  <!-- 核心模擬引擎與介面控制器 -->
+  <script src="js/engine.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
